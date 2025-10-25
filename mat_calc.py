@@ -6,7 +6,7 @@ def take_matrix():
     matrix = [list(map(float, input().split())) for _ in range(rows)] 
     return np.array(matrix)
 
-print("\n************Matrix Calculator, Made by YASH!!************")
+print("\n************Matrix Calculator, by YASH!!************")
 
 while True:
     print("\n1. Add\n2. Substract\n3. Multiply\n4. Transpose\n5. Inverse\n6. Determiinant\n7. Leave Calc")
@@ -67,3 +67,4 @@ while True:
             
     else:
         print("\nInvalid choice!!")
+
